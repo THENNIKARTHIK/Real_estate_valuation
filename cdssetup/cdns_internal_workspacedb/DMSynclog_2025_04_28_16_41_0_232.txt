@@ -1,0 +1,9 @@
+[INFO][2025:04:28-16:41:0:460] - Number of files added:47
+[INFO][2025:04:28-16:41:0:742] - Number of files deleted:0
+[INFO][2025:04:28-16:41:0:746] - Folder Path:C:/Users/ACER/AppData/Roaming/SPB_Data/cdssetup/workspace
+[INFO][2025:04:28-16:41:0:765] - Downloading component database
+[INFO][2025:04:28-16:41:0:801] - Home:C:\Users\ACER\AppData\Roaming\SPB_Data
+[INFO][2025:04:28-16:41:0:808] - UserName:23beece170@kahedu.edu.in
+[INFO][2025:04:28-16:41:0:828] - Server is running @ http://0.0.0.0:50225 at time : Mon Apr 28 2025 16:41:00 GMT+0530 (India Standard Time) Tool:Capture
+[INFO][2025:04:28-16:41:0:852] - Port:50225 Cloud Server - https://pcb.cadence.com
+[INFO][2025:04:28-16:41:0:878] - Logging State: OFF
