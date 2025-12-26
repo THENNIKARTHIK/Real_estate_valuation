@@ -4,5 +4,7 @@ __pycache__/
 *.xlsx
 .env
 .DS_Store
-data/*.csv
-models/*.pkl
+data/
+models/
+.notebooks_checkpoints/
+

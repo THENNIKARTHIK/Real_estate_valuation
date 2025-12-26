@@ -1,7 +1,0 @@
-\t (00:00:56) cds_root Unknown Unknown (unrelease) [unrelease] Windows SPB 64-bit Edition
-\t (00:00:56)     Journal start - Mon Apr 28 20:09:50 2025
-\t (00:00:56)         Host=DESKTOP-HJU0FCD User=ACER Pid=9016 CPUs=16
-\t (00:00:56) CmdLine= cds_root.exe 
-\t (00:00:56) 
-\t (00:00:56) skill setRedsGlobalTypes()
-\t (00:00:56) skill acns_setGlobalTypes()
